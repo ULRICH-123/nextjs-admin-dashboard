@@ -12,11 +12,11 @@ import { Providers } from "./providers";
 
 export const metadata: Metadata = {
   title: {
-    template: "%s | NextAdmin - Next.js Dashboard Kit",
-    default: "NextAdmin - Next.js Dashboard Kit",
+    template: "%s | Djem's Stay — Gestion d'hébergements",
+    default: "Djem's Stay — Plateforme de gestion des hébergements",
   },
   description:
-    "Next.js admin dashboard toolkit with 200+ templates, UI components, and integrations for fast dashboard development.",
+    "Djem's Stay est une plateforme de gestion d'hébergements conçue pour les hôtels, résidences meublées, appartements, villas et auberges en Afrique.",
 };
 
 export default function RootLayout({ children }: PropsWithChildren) {

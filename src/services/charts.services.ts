@@ -40,17 +40,16 @@ export async function getDevicesUsedData(
 export async function getPaymentsOverviewData(
   timeFrame?: "monthly" | "yearly" | (string & {}),
 ) {
-  // Fake delay
   await new Promise((resolve) => setTimeout(resolve, 1000));
 
   if (timeFrame === "yearly") {
     return {
       received: [
-        { x: 2020, y: 450 },
-        { x: 2021, y: 620 },
-        { x: 2022, y: 780 },
-        { x: 2023, y: 920 },
-        { x: 2024, y: 1080 },
+        { x: 2020, y: 4500 },
+        { x: 2021, y: 6200 },
+        { x: 2022, y: 7800 },
+        { x: 2023, y: 9200 },
+        { x: 2024, y: 10800 },
       ],
       due: [
         { x: 2020, y: 1480 },
@@ -65,80 +64,79 @@ export async function getPaymentsOverviewData(
   return {
     received: [
       { x: "Jan", y: 0 },
-      { x: "Feb", y: 20 },
-      { x: "Mar", y: 35 },
-      { x: "Apr", y: 45 },
-      { x: "May", y: 35 },
-      { x: "Jun", y: 55 },
-      { x: "Jul", y: 65 },
-      { x: "Aug", y: 50 },
-      { x: "Sep", y: 65 },
-      { x: "Oct", y: 75 },
-      { x: "Nov", y: 60 },
-      { x: "Dec", y: 75 },
+      { x: "Fév", y: 180 },
+      { x: "Mar", y: 320 },
+      { x: "Avr", y: 410 },
+      { x: "Mai", y: 380 },
+      { x: "Juin", y: 540 },
+      { x: "Juil", y: 620 },
+      { x: "Aoû", y: 490 },
+      { x: "Sep", y: 670 },
+      { x: "Oct", y: 750 },
+      { x: "Nov", y: 590 },
+      { x: "Déc", y: 840 },
     ],
     due: [
-      { x: "Jan", y: 15 },
-      { x: "Feb", y: 9 },
-      { x: "Mar", y: 17 },
-      { x: "Apr", y: 32 },
-      { x: "May", y: 25 },
-      { x: "Jun", y: 68 },
-      { x: "Jul", y: 80 },
-      { x: "Aug", y: 68 },
-      { x: "Sep", y: 84 },
-      { x: "Oct", y: 94 },
-      { x: "Nov", y: 74 },
-      { x: "Dec", y: 62 },
+      { x: "Jan", y: 120 },
+      { x: "Fév", y: 85 },
+      { x: "Mar", y: 160 },
+      { x: "Avr", y: 290 },
+      { x: "Mai", y: 210 },
+      { x: "Juin", y: 340 },
+      { x: "Juil", y: 480 },
+      { x: "Aoû", y: 370 },
+      { x: "Sep", y: 520 },
+      { x: "Oct", y: 610 },
+      { x: "Nov", y: 430 },
+      { x: "Déc", y: 380 },
     ],
   };
 }
 
 export async function getWeeksProfitData(timeFrame?: string) {
-  // Fake delay
   await new Promise((resolve) => setTimeout(resolve, 1000));
 
   if (timeFrame === "last week") {
     return {
       sales: [
-        { x: "Sat", y: 33 },
-        { x: "Sun", y: 44 },
-        { x: "Mon", y: 31 },
-        { x: "Tue", y: 57 },
-        { x: "Wed", y: 12 },
-        { x: "Thu", y: 33 },
-        { x: "Fri", y: 55 },
+        { x: "Sam", y: 33 },
+        { x: "Dim", y: 44 },
+        { x: "Lun", y: 31 },
+        { x: "Mar", y: 57 },
+        { x: "Mer", y: 12 },
+        { x: "Jeu", y: 33 },
+        { x: "Ven", y: 55 },
       ],
       revenue: [
-        { x: "Sat", y: 10 },
-        { x: "Sun", y: 20 },
-        { x: "Mon", y: 17 },
-        { x: "Tue", y: 7 },
-        { x: "Wed", y: 10 },
-        { x: "Thu", y: 23 },
-        { x: "Fri", y: 13 },
+        { x: "Sam", y: 10 },
+        { x: "Dim", y: 20 },
+        { x: "Lun", y: 17 },
+        { x: "Mar", y: 7 },
+        { x: "Mer", y: 10 },
+        { x: "Jeu", y: 23 },
+        { x: "Ven", y: 13 },
       ],
     };
   }
 
   return {
     sales: [
-      { x: "Sat", y: 44 },
-      { x: "Sun", y: 55 },
-      { x: "Mon", y: 41 },
-      { x: "Tue", y: 67 },
-      { x: "Wed", y: 22 },
-      { x: "Thu", y: 43 },
-      { x: "Fri", y: 65 },
+      { x: "Sam", y: 44 },
+      { x: "Dim", y: 55 },
+      { x: "Lun", y: 41 },
+      { x: "Mar", y: 67 },
+      { x: "Mer", y: 22 },
+      { x: "Jeu", y: 43 },
+      { x: "Ven", y: 65 },
     ],
     revenue: [
-      { x: "Sat", y: 13 },
-      { x: "Sun", y: 23 },
-      { x: "Mon", y: 20 },
-      { x: "Tue", y: 8 },
-      { x: "Wed", y: 13 },
-      { x: "Thu", y: 27 },
-      { x: "Fri", y: 15 },
+      { x: "Sam", y: 13 },
+      { x: "Dim", y: 23 },
+      { x: "Lun", y: 20 },
+      { x: "Mar", y: 8 },
+      { x: "Mer", y: 13 },
+      { x: "Jeu", y: 27 },
+      { x: "Ven", y: 15 },
     ],
   };
 }

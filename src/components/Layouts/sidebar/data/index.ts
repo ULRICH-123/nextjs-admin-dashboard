@@ -2,91 +2,242 @@ import * as Icons from "../icons";
 
 export const NAV_DATA = [
   {
-    label: "MAIN MENU",
+    label: "TABLEAU DE BORD",
     items: [
       {
-        title: "Dashboard",
+        title: "Vue d'ensemble",
         icon: Icons.HomeIcon,
         items: [
           {
-            title: "eCommerce",
+            title: "Dashboard",
             url: "/",
           },
         ],
       },
       {
-        title: "Calendar",
+        title: "Calendrier",
         url: "/calendar",
         icon: Icons.Calendar,
         items: [],
       },
+    ],
+  },
+  {
+    label: "GESTION",
+    items: [
       {
-        title: "Profile",
-        url: "/profile",
-        icon: Icons.User,
-        items: [],
-      },
-      {
-        title: "Forms",
-        icon: Icons.Alphabet,
+        title: "Résidences",
+        icon: Icons.FourCircle,
         items: [
           {
-            title: "Form Elements",
-            url: "/forms/form-elements",
+            title: "Toutes les résidences",
+            url: "/residences",
           },
           {
-            title: "Form Layout",
-            url: "/forms/form-layout",
+            title: "Ajouter une résidence",
+            url: "/residences/ajouter",
           },
         ],
       },
       {
-        title: "Tables",
-        url: "/tables",
+        title: "Chambres & Logements",
         icon: Icons.Table,
         items: [
           {
-            title: "Tables",
+            title: "Liste des logements",
+            url: "/logements",
+          },
+        ],
+      },
+      {
+        title: "Réservations",
+        icon: Icons.Table,
+        items: [
+          {
+            title: "Toutes les réservations",
+            url: "/reservations",
+          },
+          {
+            title: "Nouvelle réservation",
+            url: "/reservations/nouvelle",
+          },
+        ],
+      },
+      {
+        title: "Clients",
+        icon: Icons.User,
+        items: [
+          {
+            title: "Liste des clients",
+            url: "/clients",
+          },
+        ],
+      },
+      {
+        title: "Paiements",
+        icon: Icons.PieChart,
+        items: [
+          {
+            title: "Suivi des paiements",
+            url: "/paiements",
+          },
+          {
+            title: "Factures",
             url: "/tables",
           },
         ],
       },
       {
-        title: "Pages",
-        icon: Icons.Alphabet,
+        title: "Finances",
+        icon: Icons.Authentication,
         items: [
           {
-            title: "Settings",
-            url: "/pages/settings",
+            title: "Gestion financière",
+            url: "/finances",
           },
         ],
       },
     ],
   },
   {
-    label: "OTHERS",
+    label: "OPÉRATIONS",
     items: [
       {
-        title: "Charts",
-        icon: Icons.PieChart,
+        title: "Check-in / Check-out",
+        icon: Icons.Calendar,
         items: [
           {
-            title: "Basic Chart",
-            url: "/charts/basic-chart",
+            title: "Check-in",
+            url: "/check-in",
+          },
+          {
+            title: "Check-out",
+            url: "/check-out",
           },
         ],
       },
       {
-        title: "UI Elements",
+        title: "Cautions",
+        icon: Icons.Alphabet,
+        items: [
+          {
+            title: "Gestion des cautions",
+            url: "/cautions",
+          },
+        ],
+      },
+      {
+        title: "Personnel",
+        icon: Icons.User,
+        items: [
+          {
+            title: "Gestion du personnel",
+            url: "/personnel",
+          },
+        ],
+      },
+      {
+        title: "Housekeeping",
         icon: Icons.FourCircle,
         items: [
           {
-            title: "Alerts",
-            url: "/ui-elements/alerts",
+            title: "Housekeeping",
+            url: "/housekeeping",
           },
+        ],
+      },
+      {
+        title: "Maintenance",
+        icon: Icons.PieChart,
+        items: [
           {
-            title: "Buttons",
-            url: "/ui-elements/buttons",
+            title: "Maintenance",
+            url: "/maintenance",
+          },
+        ],
+      },
+      {
+        title: "Stocks",
+        icon: Icons.Table,
+        items: [
+          {
+            title: "Gestion des stocks",
+            url: "/stocks",
+          },
+        ],
+      },
+      {
+        title: "Restaurant",
+        icon: Icons.PieChart,
+        items: [
+          {
+            title: "Restaurant & Bar",
+            url: "/restaurant",
+          },
+        ],
+      },
+      {
+        title: "Salles & événements",
+        icon: Icons.PieChart,
+        items: [
+          {
+            title: "Salles & événements",
+            url: "/evenements",
+          },
+        ],
+      },
+      {
+        title: "Portail",
+        icon: Icons.HomeIcon,
+        items: [
+          {
+            title: "Portail de réservation",
+            url: "/portail",
+          },
+        ],
+      },
+      {
+        title: "Notifications",
+        icon: Icons.Calendar,
+        items: [
+          {
+            title: "Notifications",
+            url: "/notifications",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    label: "ANALYSE",
+    items: [
+      {
+        title: "Rapports",
+        icon: Icons.PieChart,
+        items: [
+          {
+            title: "Rapports",
+            url: "/rapports",
+          },
+        ],
+      },
+      {
+        title: "Administration",
+        icon: Icons.User,
+        items: [
+          {
+            title: "Administration",
+            url: "/administration",
+          },
+        ],
+      },
+      {
+        title: "IA Premium",
+        icon: Icons.Authentication,
+        items: [
+          {
+            title: "Intelligence Artificielle",
+            url: "/intelligence-artificielle",
           },
         ],
       },

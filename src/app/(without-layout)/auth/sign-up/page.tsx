@@ -1,10 +1,10 @@
 import Signup from "@/components/Auth/Signup";
 import type { Metadata } from "next";
-import Image from "next/image";
+import { Logo } from "@/components/logo";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Sign up",
+  title: "Inscription | Djem's Stay",
 };
 
 export default function SignUp() {
@@ -19,41 +19,22 @@ export default function SignUp() {
       <div className="hidden w-full p-6 xl:block xl:w-1/2">
         <div className="custom-gradient-1 overflow-hidden rounded-2xl px-15 pt-12.5 dark:bg-dark-2! dark:bg-none">
           <Link className="mb-10 inline-block" href="/">
-            <Image
-              className="hidden dark:block"
-              src={"/images/logo/logo.svg"}
-              alt="Logo"
-              width={176}
-              height={32}
-            />
-            <Image
-              className="dark:hidden"
-              src={"/images/logo/logo-dark.svg"}
-              alt="Logo"
-              width={176}
-              height={32}
-            />
+            <Logo />
           </Link>
           <p className="mb-3 text-xl font-medium text-dark dark:text-white">
-            Create your account
+            Créez votre compte Djem&apos;s Stay
           </p>
 
           <h1 className="mb-4 text-2xl font-bold text-dark dark:text-white sm:text-heading-3">
-            Start your journey
+            Lancez la gestion de vos hébergements
           </h1>
 
           <p className="w-full max-w-[375px] font-medium text-dark-4 dark:text-dark-6">
-            Create an account with email and password to begin.
+            Inscrivez-vous avec votre email pour commencer à piloter vos établissements.
           </p>
 
           <div className="mt-31">
-            <Image
-              src={"/images/grids/grid-02.svg"}
-              alt="Logo"
-              width={405}
-              height={325}
-              className="mx-auto dark:opacity-30"
-            />
+            <div className="mx-auto h-[325px] w-[405px] rounded-[40px] bg-white/60 dark:bg-white/10" />
           </div>
         </div>
       </div>

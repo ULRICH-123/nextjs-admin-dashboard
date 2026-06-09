@@ -1,6 +1,5 @@
 "use client";
 
-import { authClient, getSession } from "@/lib/auth/auth-client";
 import Image from "next/image";
 import { type ChangeEvent, useEffect, useId, useState } from "react";
 import { toast } from "sonner";
@@ -58,8 +57,13 @@ export function ProfileImageUploader({
     setImageSrc(base64);
 
     try {
-      await authClient.updateUser({ image: base64 });
-      await getSession();
+      const res = await fetch("/api/auth/update-profile", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ image: base64 }),
+      });
+      if (!res.ok) throw new Error();
+      toast.success("Photo mise à jour");
     } catch {
       toast.error("Upload failed");
     }
